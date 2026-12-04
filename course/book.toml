@@ -1,0 +1,10 @@
+[book]
+authors = ["klion26"]
+language = "en"
+src = "src"
+title = "paxos from scratch"
+
+[output.html]
+admonitions = true
+additional-css = ["answer.css"]
+site-url = "/paxos_from_scratch/"

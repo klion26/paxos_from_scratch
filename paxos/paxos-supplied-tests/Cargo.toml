@@ -1,0 +1,7 @@
+[package]
+name = "paxos-supplied-tests"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+paxos-core = { path = "../paxos-core" }

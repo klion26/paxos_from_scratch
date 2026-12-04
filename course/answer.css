@@ -1,0 +1,47 @@
+details.answer {
+  margin: 1.25rem 0;
+  border: 1px solid var(--table-border-color);
+  border-radius: 8px;
+  background: var(--quote-bg);
+}
+
+details.answer > summary {
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--links);
+  list-style: none;
+  user-select: none;
+}
+
+details.answer > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.answer > summary::marker {
+  content: "";
+}
+
+details.answer > summary::before {
+  content: "▸";
+  display: inline-block;
+  width: 1em;
+  transition: transform 0.15s ease;
+}
+
+details.answer[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+details.answer[open] > summary {
+  border-bottom: 1px solid var(--table-border-color);
+}
+
+details.answer > :not(summary) {
+  margin-left: 0.9rem;
+  margin-right: 0.9rem;
+}
+
+#mdbook-content .checkbox-label {
+  text-align: center;
+}

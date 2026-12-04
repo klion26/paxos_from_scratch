@@ -1,0 +1,22 @@
+[workspace]
+resolver = "3"
+members = [
+    "paxos/paxos-core",
+    "paxos/paxos-supplied-tests",
+    "paxos-learner/paxos-learner-core",
+    "paxos-learner/paxos-learner-supplied-tests",
+    "xtask"
+]
+default-members = [
+    "paxos/paxos-core",
+    "paxos/paxos-supplied-tests",
+    "paxos-learner/paxos-learner-core",
+    "paxos-learner/paxos-learner-supplied-tests",
+    "xtask",
+]
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace.dependencies]
