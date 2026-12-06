@@ -101,7 +101,3 @@ Proposer 首先询问所有的 Acceptor 自己将以 `self_round` 为序号提�
 - 如果一直选择自己的
 </details>
 
-
-- 这里是否需要增加 prepare/accepting 状态超时的情况呢？
-  - 超时会影响的是啥（单点，还是单轮）
-
